@@ -20,3 +20,33 @@ malware/
 *.tmp
 *.log
 __pycache__/
+
+# Additional sensitive artifacts
+*.qcow2
+*.vhd
+*.vhdx
+*.iso
+*.mem
+*.dmp
+*.raw
+*.E01
+*.pcap
+*.pcapng
+
+# Analysis artifacts
+quarantine/
+secrets/
+logs/
+reports/
+storage/
+artifacts/
+dropped/
+payloads/
+
+# Python
+.venv/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
