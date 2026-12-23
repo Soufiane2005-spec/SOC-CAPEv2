@@ -1,0 +1,22 @@
+﻿# Secrets
+.env
+*.pem
+*.key
+credentials.*
+
+# Virtual machines
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+
+# Malware samples and sensitive artifacts
+samples/
+malware/
+*.exe
+*.dll
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/
